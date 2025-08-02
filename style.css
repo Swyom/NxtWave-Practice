@@ -1,0 +1,212 @@
+#navItem1 {
+    color: #d3e33e;
+    font-family: "Roboto", sans-serif;
+}
+
+.logo {
+    width: 80px;
+    height: 70px;
+}
+
+.banner-section-bg-container {
+    height: 70vh;
+    width: 100%;
+    background-image: url("https://www.dotyeti.com/wp-content/uploads/2022/11/curtis-tea.jpg");
+    background-size: cover;
+    color: rgb(6, 8, 10);
+    font-family: "Roboto", sans-serif;
+    font-size: 30px;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+}
+
+.custom-button {
+    width: 130px;
+    height: 45px;
+    color: white;
+    background-color: #d3e33e;
+    border: none;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.custom-outline-button {
+    width: 130px;
+    height: 45px;
+    color: white;
+    background-color: transparent;
+    border: 1px solid #d0d0d0;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.wcu-section{
+    background-color: #d0d0d0;
+}
+
+.wcu-section-heading{
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 28px;
+    color: azure;
+}
+.wcu-section-paragraph{
+    font-family: "Roboto";
+    font-size: 16px;
+    color: #5a715a;
+}
+
+.wcu-card{
+    background-color: white;
+    text-align: center;
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    border-radius: 16px;
+
+}
+.wcu-card-image{
+    height: 90px;
+    width: 87px;
+}
+.wcu-card-title{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 22px;
+    color: #5a715a;
+}
+.wcu-card-description{
+    font-family: "Roboto";
+    font-size: 16px;
+    color: #d0d0d0;
+}
+.offers{
+    color: #323f4b;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.explor-menu-section{
+    background-color: white;
+}
+
+.menu-section-heading{
+    font-family: "Roboto";
+    font-weight: 700;
+    font-style: 28px;
+    color: #183b56;
+}
+
+.menu-image-section{
+    border-radius: 16px;
+    margin-bottom: 20px;
+    width: 290px;
+    height: 309px;
+}
+
+.my-container{
+    border-style: solid;
+    border-width: 3px;
+    border-color: blue;
+}
+
+.box{
+    background-color: lightblue;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 20px;
+}
+
+.width-in-px{
+    width: 300px;
+}
+
+.width-in-percentage{
+    width: 50%;
+}
+
+.menue-card-title{
+    color: #323f4b;
+    font-family: "roboto";
+    font-weight:500;
+    font-size: 18px;
+    margin-top: 24px;
+
+}
+
+.menue-item-link{
+    color: #d0d0d0;
+    font-family: "roboto";
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.menu-item-card{
+  border-radius: 16px;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+.healthy-food-section {
+  background-color: #f9fbfe;
+}
+.healthy-food-section-img {
+  width: 270px;
+}
+.healthy-food-section-heading {
+  font-family: "Roboto";
+  font-weight: 700;
+  font-size: 28px;
+  color: #183b56;
+}
+.healthy-food-section-description {
+  color: #5a7184;
+  font-family: "Roboto";
+  font-size: 16px;
+}
+.custom-button {
+  width: 130px;
+  height: 45px;
+  color: white;
+  background-color: #d0b200;
+  border-width: 0;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+.delivery-and-payment-section-img {
+  width: 270px;
+}
+.delivery-and-payment-section-heading {
+  font-family: "Roboto";
+  font-weight: 700;
+  font-size: 28px;
+  color: #183b56;
+}
+.delivery-and-payment-section-description {
+  color: #5a7184;
+  font-family: "Roboto";
+  font-size: 16px;
+}
+.payment-card-img {
+  width: 50px;
+  height: 50px;
+  margin-right: 28px;
+}
+.thanking-customers-section {
+  background-color: #d0b2001a;
+}
+.thanking-customers-section-heading {
+  font-family: "Roboto";
+  font-weight: 700;
+  font-size: 28px;
+  color: #183b56;
+}
+.thanking-customers-section-description {
+  color: #5a7184;
+  font-family: "Roboto";
+  font-size: 16px;
+}
+.thanking-customers-section-img {
+  width: 270px;
+  margin-bottom: 20px;
+}
